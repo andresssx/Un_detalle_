@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Un detalle</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to bottom right, #ffe6f0, #ffffff);
+    text-align: center;
+    color: #333;
+}
+
+section {
+    padding: 60px 20px;
+}
+
+h1 {
+    font-size: 2.5em;
+    color: #d63384;
+}
+
+.card {
+    background: white;
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: scale(1.02);
+}
+
+img {
+    width: 100%;
+    max-height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+button {
+    padding: 12px 25px;
+    background-color: #ff4d88;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 1em;
+}
+
+button:hover {
+    background-color: #e6005c;
+}
+
+.hidden {
+    display: none;
+}
+</style>
+</head>
+
+<body>
+
+<section>
+    <h1>Todo empezó con una simple coincidencia</h1>
+    <p>Quién diría que un juego nos iba a cruzar en el momento correcto.</p>
+    <button onclick="mostrar()">Ver nuestros momentos ❤️</button>
+</section>
+
+<section id="contenido" class="hidden">
+
+    <div class="card">
+        <img src="El comienzo.png" alt="Momento 1">
+        <h2>El comienzo</h2>
+        <p>
+        Todo empezó con una partida.  
+        Lo que parecía algo normal… terminó siendo el inicio de algo que hoy valoro mucho.
+        </p>
+    </div>
+
+    <div class="card">
+        <img src="Momento unico.jpeg" alt="Momento 2">
+        <h2>Un momento único</h2>
+        <p>
+        Hay momentos que no necesitan ser perfectos para ser inolvidables.  
+        Ese día entendí que cada instante contigo se siente diferente.
+        </p>
+    </div>
+
+    <div class="card">
+        <img src="Cada día mejor.png" alt="Momento 3">
+        <h2>Cada día mejor</h2>
+        <p>
+        Lo que más me gusta es que cada día contigo supera al anterior.  
+        Y eso… no pasa con cualquiera.
+        </p>
+    </div>
+
+</section>
+
+<script>
+function mostrar() {
+    document.getElementById("contenido").classList.remove("hidden");
+}
+</script>
+
+</body>
+</html>
